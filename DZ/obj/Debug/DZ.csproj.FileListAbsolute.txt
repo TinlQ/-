@@ -1,0 +1,7 @@
+D:\PRAKT\DZ\bin\Debug\DZ.exe.config
+D:\PRAKT\DZ\bin\Debug\DZ.exe
+D:\PRAKT\DZ\bin\Debug\DZ.pdb
+D:\PRAKT\DZ\obj\Debug\DZ.csproj.AssemblyReference.cache
+D:\PRAKT\DZ\obj\Debug\DZ.csproj.CoreCompileInputs.cache
+D:\PRAKT\DZ\obj\Debug\DZ.exe
+D:\PRAKT\DZ\obj\Debug\DZ.pdb

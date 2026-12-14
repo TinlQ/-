@@ -1,0 +1,7 @@
+D:\PRAKT\PRACTIK 15\bin\Debug\PRACTIK 15.exe.config
+D:\PRAKT\PRACTIK 15\bin\Debug\PRACTIK 15.exe
+D:\PRAKT\PRACTIK 15\bin\Debug\PRACTIK 15.pdb
+D:\PRAKT\PRACTIK 15\obj\Debug\PRACTIK 15.csproj.AssemblyReference.cache
+D:\PRAKT\PRACTIK 15\obj\Debug\PRACTIK 15.csproj.CoreCompileInputs.cache
+D:\PRAKT\PRACTIK 15\obj\Debug\PRACTIK 15.exe
+D:\PRAKT\PRACTIK 15\obj\Debug\PRACTIK 15.pdb

@@ -1,0 +1,10 @@
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\bin\Debug\Задание 18.exe.config
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\bin\Debug\Задание 18.exe
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\bin\Debug\Задание 18.pdb
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\obj\Debug\Задание 18.csproj.AssemblyReference.cache
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\obj\Debug\Задание_18.Form1.resources
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\obj\Debug\Задание_18.Properties.Resources.resources
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\obj\Debug\Задание 18.csproj.GenerateResource.cache
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\obj\Debug\Задание 18.csproj.CoreCompileInputs.cache
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\obj\Debug\Задание 18.exe
+D:\Users\1213-9\Documents\2-ИСП\Прохорчук\Forms\Задание 18\obj\Debug\Задание 18.pdb

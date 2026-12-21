@@ -1,4 +1,4 @@
-﻿using Microsoft.SqlServer.Server;
+
 using System;
 
 namespace PracticalWork16Task5

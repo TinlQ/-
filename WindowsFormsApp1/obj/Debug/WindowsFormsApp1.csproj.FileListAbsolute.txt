@@ -1,0 +1,12 @@
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+D:\Users\1214S-5\Documents\2-ИСП\ИТ\Прохорчук\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form2.resources

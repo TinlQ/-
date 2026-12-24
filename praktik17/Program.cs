@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 
-namespace Practic17
+namespace PracticalWork17Task5
 {
     // Родительский класс — абстрактный
     abstract class WaterVehicle
@@ -386,9 +386,18 @@ namespace Practic17
                 while (repeatChoice == "д" || repeatChoice == "Д")
                 {
                     Console.WriteLine();
-                    MotorBoat waterCraft = new MotorBoat();
-                    waterCraft.InputInfo();
-                    waterCraft.InputExtraInfo();
+
+                    MotorBoat waterCraft = new MotorBoat(
+                        vesselName: "Катер",
+                        vesselType: "катер",
+                        speedKilometersPerHour: 40.0,
+                        carryingCapacityKilograms: 800.0,
+                        vesselSizeMeters: 8.0,
+                        ownerName: "Пётр",
+                        manufacturerCompanyName: "Завод",
+                        enginePowerHorsepower: 150,
+                        maxPassengers: 6);
+
                     waterCraft.PrintInfo();
 
                     bool isValidTravelTime = false;
@@ -454,6 +463,8 @@ namespace Practic17
                 {
                     Console.ReadKey();
                 }
+                GC.Collect();
+                GC.WaitForPendingFinalizers();
             }
         }
     }

@@ -463,8 +463,6 @@ namespace Practic17
                 {
                     Console.ReadKey();
                 }
-                GC.Collect();
-                GC.WaitForPendingFinalizers();
             }
         }
     }

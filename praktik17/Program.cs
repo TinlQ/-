@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace PracticalWork17Task5
+namespace Practic17
 {
     // Родительский класс — абстрактный
     abstract class WaterVehicle

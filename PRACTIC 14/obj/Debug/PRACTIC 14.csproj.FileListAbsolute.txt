@@ -1,7 +1,0 @@
-D:\PRAKT\PRACTIC 14\bin\Debug\PRACTIC 14.exe.config
-D:\PRAKT\PRACTIC 14\bin\Debug\PRACTIC 14.exe
-D:\PRAKT\PRACTIC 14\bin\Debug\PRACTIC 14.pdb
-D:\PRAKT\PRACTIC 14\obj\Debug\PRACTIC 14.csproj.AssemblyReference.cache
-D:\PRAKT\PRACTIC 14\obj\Debug\PRACTIC 14.csproj.CoreCompileInputs.cache
-D:\PRAKT\PRACTIC 14\obj\Debug\PRACTIC 14.exe
-D:\PRAKT\PRACTIC 14\obj\Debug\PRACTIC 14.pdb

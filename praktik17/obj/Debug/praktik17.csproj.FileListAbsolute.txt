@@ -1,0 +1,7 @@
+D:\PRAKT\praktik17\bin\Debug\praktik17.exe.config
+D:\PRAKT\praktik17\bin\Debug\praktik17.exe
+D:\PRAKT\praktik17\bin\Debug\praktik17.pdb
+D:\PRAKT\praktik17\obj\Debug\praktik17.csproj.AssemblyReference.cache
+D:\PRAKT\praktik17\obj\Debug\praktik17.csproj.CoreCompileInputs.cache
+D:\PRAKT\praktik17\obj\Debug\praktik17.exe
+D:\PRAKT\praktik17\obj\Debug\praktik17.pdb
